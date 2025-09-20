@@ -1,0 +1,29 @@
+#outerbox{
+  background-color: azure;
+}
+#iconsize{
+  font-size: 32px;
+}
+
+#hey{
+   text-decoration: none;
+   font-size: 32px;
+   color: black;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+#heytwo{
+  text-decoration: none;
+  font-size: 32px;
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#navbar{
+  padding-top: 15px;
+  padding-bottom: 15px;
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  margin-right: 60px;
+}
